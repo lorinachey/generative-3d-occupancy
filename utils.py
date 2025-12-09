@@ -8,6 +8,7 @@ from scipy.spatial.transform import Rotation
 def inverse_homogeneous_transform(matrix: np.ndarray) -> np.ndarray:
     """
     Compute the inverse of a 4x4 homogeneous transformation matrix.
+    Can be used to transform a point from the world frame to the robot's frame.
 
     Parameters
     ----------
@@ -47,6 +48,7 @@ def homogeneous_transform(
     """
     Generate a homogeneous transformation matrix from a translation vector
     and a quaternion rotation.
+    Can be used to transform a point from the robot's frame to the world frame.
 
     Parameters
     ----------
@@ -93,6 +95,7 @@ def points_within_distance(
 ) -> np.ndarray:
     """
     Find all points within a specified distance from a given (x, y) location.
+    Can be used to crop the point cloud to the robot's immediate vicinity.
 
     Parameters
     ----------
